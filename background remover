@@ -1,0 +1,9 @@
+from rembg import remove
+from PIL import Image
+from pillow_heif import register_heif_opener
+register_heif_opener()
+input_image = Image.open("input.HEIC")
+output_image = remove(input_image)
+output_image.save("output.png")
+print("Background removed successfully!")
+print("Output: output.png")
