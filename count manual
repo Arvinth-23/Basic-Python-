@@ -1,0 +1,5 @@
+num = [10,20,30]
+count = 0
+for x in  num :
+    count += 1
+print(count)
