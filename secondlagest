@@ -1,0 +1,12 @@
+// This program is to find the second largest in the array without sorting
+a = [10,71,23,43,25,34]
+first =0
+sec =0
+for num in a:
+    if num>first:
+        sec = first 
+        first = num
+    elif num > sec:
+        sec = num
+print(sec)
+
