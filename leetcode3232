@@ -1,0 +1,11 @@
+// This is used to analyze the array nums which has single digit number
+ class Solution:
+    def canAliceWin(self, nums: List[int]) -> bool:
+        single =0
+        double =0
+        for num in nums:
+            if 1<= num<=9:
+                single += num
+            else:
+                double += num
+        return single != double
