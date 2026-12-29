@@ -1,0 +1,7 @@
+num = int(input("Enter a number: "))
+count = int(0)
+while num!=0:
+    count = count + num %10
+    num = int(num /10)
+print(count)
+
